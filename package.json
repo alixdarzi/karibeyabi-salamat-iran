@@ -1,0 +1,49 @@
+{
+  "name": "healthcare-jobs-iran",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "vinext dev",
+    "build": "vinext build",
+    "start": "vinext start",
+    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next --ignore-pattern .domain-test-build",
+    "typecheck": "tsc --noEmit",
+    "test:domain": "tsc -p tsconfig.domain-tests.json && node --test .domain-test-build/tests/domain-policy.test.js .domain-test-build/tests/operational-foundation.test.js .domain-test-build/tests/iran-locations.test.js .domain-test-build/tests/map-provider.test.js .domain-test-build/tests/market-persistence.test.js .domain-test-build/tests/market-operations.test.js .domain-test-build/tests/market-conversations.test.js .domain-test-build/tests/market-listing-reports.test.js .domain-test-build/tests/file-security.test.js .domain-test-build/tests/retention-preview.test.js .domain-test-build/tests/public-jobs.test.js .domain-test-build/tests/public-organizations.test.js .domain-test-build/tests/analytics-foundation.test.js .domain-test-build/tests/candidate-profile.test.js .domain-test-build/tests/application-questionnaire.test.js .domain-test-build/tests/application-submission.test.js .domain-test-build/tests/application-persistence.test.js .domain-test-build/tests/application-workflow.test.js .domain-test-build/tests/application-engagement.test.js .domain-test-build/tests/employer-workspace.test.js .domain-test-build/tests/admin-operations.test.js .domain-test-build/tests/abuse-reports.test.js .domain-test-build/tests/credential-private-download.test.js .domain-test-build/tests/resume-upload.test.js .domain-test-build/tests/session-principal.test.js",
+    "test:analytics": "node scripts/analytics-privacy-audit.mjs",
+    "test:a11y": "node scripts/accessibility-audit.mjs",
+    "test:security": "node scripts/pilot-security-audit.mjs",
+    "test:performance": "node scripts/check-client-budget.mjs"
+  },
+  "dependencies": {
+    "iran-cities-json": "2.0.0",
+    "leaflet": "1.9.4",
+    "next": "16.2.6",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "vazirmatn": "33.0.3"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.37.1",
+    "@cloudflare/workers-types": "4.20260515.1",
+    "@openai/sites-vite-plugin": "^0.1.0 || ^0.2.0",
+    "@tailwindcss/postcss": "4.2.1",
+    "@types/leaflet": "1.9.22",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "@vitejs/plugin-rsc": "0.5.26",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.6",
+    "react-server-dom-webpack": "19.2.6",
+    "tailwindcss": "4.2.1",
+    "typescript": "5.9.3",
+    "vinext": "1.0.0-beta.3",
+    "vite": "8.0.13",
+    "wrangler": "4.92.0"
+  },
+  "type": "module"
+}

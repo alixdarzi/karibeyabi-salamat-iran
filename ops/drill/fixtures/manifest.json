@@ -1,0 +1,23 @@
+{
+  "author": "alidr2",
+  "last_modified_by": "alidr2",
+  "generated_at": "2026-09-09T08:50:58.230373Z",
+  "environment": "karibeyabi-salamat-drill",
+  "contains_real_personal_data": false,
+  "files": [
+    {
+      "object_key": "drill/fixtures/synthetic-resume.pdf",
+      "path": "synthetic-resume.pdf",
+      "content_type": "application/pdf",
+      "size_bytes": 2015,
+      "sha256": "6c15c7d15d38f58c8cf4a54f69661f47acae90139c1a6ec2aa5b2f7b55461aec"
+    },
+    {
+      "object_key": "drill/fixtures/synthetic-credential.jpg",
+      "path": "synthetic-credential.jpg",
+      "content_type": "image/jpeg",
+      "size_bytes": 17465,
+      "sha256": "004fe0e14c56d0dad1e716ca3b6ef42db57769f56ee12e658b3ab926f2c89e93"
+    }
+  ]
+}

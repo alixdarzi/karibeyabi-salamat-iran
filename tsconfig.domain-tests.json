@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "declaration": false,
+    "incremental": false,
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "noEmit": false,
+    "outDir": ".domain-test-build",
+    "rootDir": ".",
+    "sourceMap": false,
+    "target": "ES2022"
+  },
+  "include": ["lib/**/*.ts", "tests/**/*.test.ts"]
+}

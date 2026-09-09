@@ -1,0 +1,12 @@
+{
+  "name": "karibeyabi-salamat-drill-control",
+  "compatibility_date": "2026-05-15",
+  "d1_databases": [
+    {
+      "binding": "DRILL_DB",
+      "database_name": "karibeyabi-salamat-drill-db",
+      "database_id": "b160e278-9d1d-4fdb-b167-0e8fadc9ef81",
+      "migrations_dir": "../../.openai/drizzle"
+    }
+  ]
+}

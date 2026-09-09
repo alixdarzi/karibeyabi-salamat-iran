@@ -1,0 +1,28 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# testing and builds
+/coverage
+/.domain-test-build/
+/.next/
+/.vinext/
+/out/
+/dist/
+
+# local and generated files
+.DS_Store
+*.pem
+.env*
+next-env.d.ts
+*.tsbuildinfo
+/.wrangler/
+/outputs/
+/work/
+/ops/drill/tmp/
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
